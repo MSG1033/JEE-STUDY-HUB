@@ -1,8 +1,41 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JEE 2027 Study Hub</title><style>
-:root{--bg:#0b1220;--panel:#121d30;--line:#2b3a54;--text:#eef4ff;--muted:#a8b7ce;--accent:#72a7ff;--good:#42d392}*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#0b1220,#101c31);color:var(--text);font:15px/1.5 system-ui,Arial}header{max-width:1100px;margin:auto;padding:25px 18px}h1{margin:0;font-size:clamp(25px,4vw,36px)}p,.muted{color:var(--muted)}nav{max-width:1100px;margin:auto;padding:0 18px 15px;display:flex;gap:8px;flex-wrap:wrap}button{background:#18263d;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px 14px;cursor:pointer;font:inherit}button.active,.primary{background:#24406a;border-color:var(--accent)}main{max-width:1100px;margin:auto;padding:0 18px 30px}.panel{display:none}.panel.active{display:block}.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:15px;margin:12px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.metric{font-size:26px;font-weight:750}.bar{height:9px;background:#26364f;border-radius:20px;overflow:hidden;margin:8px 0}.fill{height:100%;background:linear-gradient(90deg,var(--good),#8be0b8)}.subject-card h2{margin:0}.subject-head{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:transparent;border:0;padding:4px 0;font-size:19px;font-weight:700}.subject-head:hover,.chapter-head:hover{background:#1a2a42}.arrow{display:inline-block;width:18px;flex:0 0 18px;transition:transform .15s ease}.arrow.closed{transform:rotate(-90deg)}.chapter{border-top:1px solid var(--line);padding:9px 0}.chapter-head{display:flex;align-items:center;gap:8px;width:100%;text-align:left;background:transparent;border:0;border-radius:7px;padding:4px 5px;font-size:15px}.chapter-head .arrow{font-size:13px}.chapter label{display:flex;gap:8px;align-items:flex-start}.chapter input{accent-color:var(--good);margin-top:5px}.sub{padding-left:25px;color:var(--muted);font-size:13px}.sub label{display:inline-flex;margin:3px 12px 3px 0}.field{display:flex;flex-direction:column;gap:5px;margin:7px 0}.field input,.field select,input[type=search]{background:#0d1728;color:var(--text);border:1px solid var(--line);padding:9px;border-radius:8px}.settings{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}.small{font-size:12px;color:var(--muted)}.tag{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:3px 9px;color:var(--muted);font-size:12px}.actions{display:flex;gap:8px;flex-wrap:wrap}@media(max-width:600px){table{font-size:13px}td,th{padding:6px}}
+
+:root{--text:#e8fff5;--muted:#a2c5b7;--line:#245244;--accent:#47d7a0;--green:#57e3a6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--text);background:radial-gradient(ellipse at 15% 0%,rgba(23,126,93,.22),transparent 38%),radial-gradient(ellipse at 90% 20%,rgba(40,105,89,.16),transparent 34%),linear-gradient(145deg,#071610,#0a211b 55%,#102a23);background-attachment:fixed;font:15px/1.55 system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+header{max-width:1100px;margin:auto;padding:34px 18px 22px}h1{margin:0;font-size:clamp(28px,4.5vw,40px);letter-spacing:-.035em;color:#eafff5}header p,p,.muted{color:var(--muted)}
+nav{max-width:1100px;margin:auto;padding:0 18px 17px;display:flex;gap:10px;flex-wrap:wrap}
+button{color:var(--text);background:#123329;border:1px solid #285846;border-radius:10px;padding:10px 15px;font:inherit;cursor:pointer;transition:.2s ease}
+button:hover{transform:translateY(-2px);background:#194535;border-color:#54c99a;box-shadow:0 7px 18px rgba(0,0,0,.2)}button:active{transform:scale(.985)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #57e3a6;outline-offset:3px}
+button.active,.primary{background:linear-gradient(110deg,#167b5a,#267d73);border-color:#57c99a;box-shadow:0 4px 18px rgba(39,190,132,.16)}
+main{max-width:1100px;margin:auto;padding:0 18px 42px}.panel{display:none}.panel.active{display:block;animation:up .3s ease}
+.card{background:linear-gradient(145deg,rgba(17,51,40,.96),rgba(12,38,31,.98));border:1px solid var(--line);border-radius:16px;padding:17px;margin:13px 0;box-shadow:0 10px 27px rgba(0,0,0,.20);transition:border-color .2s,box-shadow .2s}
+.card:hover{border-color:#397e63;box-shadow:0 12px 30px rgba(0,0,0,.24),0 0 16px rgba(71,215,160,.07)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.metric{font-size:29px;font-weight:800;letter-spacing:-.04em;color:#d7ffed}
+.bar{height:10px;background:#1e4437;border-radius:20px;overflow:hidden;margin:9px 0}.fill{height:100%;border-radius:20px;background:linear-gradient(90deg,#2bbf88,#80e8ad);box-shadow:0 0 12px rgba(71,215,160,.3);transition:width .6s ease}
+.subject-card h2{margin:0}.subject-head{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:transparent;border:0;padding:5px 2px;font-size:19px;font-weight:750;box-shadow:none}
+.subject-head:hover,.chapter-head:hover{background:rgba(71,215,160,.06);box-shadow:none;transform:none}
+.arrow{display:inline-block;width:18px;flex:0 0 18px;transition:transform .22s}.arrow.closed{transform:rotate(-90deg);color:#70e9b4}
+.chapter{border-top:1px solid rgba(120,190,160,.16);padding:10px 0}.chapter-head{display:flex;align-items:center;gap:8px;width:100%;text-align:left;background:transparent;border:0;border-radius:8px;padding:5px 7px;font-size:15px;box-shadow:none}.chapter-head .arrow{font-size:13px}
+.chapter label{display:flex;gap:8px;align-items:flex-start}.chapter input{accent-color:#57e3a6;margin-top:5px;cursor:pointer}
+.sub{padding:5px 0 2px 27px;color:var(--muted);font-size:13px}.sub label{display:inline-flex;margin:4px 13px 4px 0;padding:4px 7px;border-radius:7px}.sub label:hover{background:rgba(71,215,160,.08);color:#eafff5}
+.field{display:flex;flex-direction:column;gap:6px;margin:8px 0;color:#d4f5e6;font-size:13px;font-weight:600}
+.field input,.field select,input[type=search]{width:100%;background:#09251c;color:var(--text);border:1px solid #2a5a46;padding:10px 11px;border-radius:9px;font:inherit;font-weight:450}
+.field input:focus,.field select:focus,input[type=search]:focus{border-color:#57e3a6;box-shadow:0 0 0 3px rgba(71,215,160,.11);outline:none}
+.settings{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+table{width:100%;border-collapse:separate;border-spacing:0;border:1px solid #285443;border-radius:10px;overflow:hidden}
+td,th{text-align:left;padding:10px 11px;border-bottom:1px solid rgba(120,190,160,.15);vertical-align:top}th{color:#caffdf;background:#163b2d;font-weight:700}tr:last-child td{border-bottom:0}table tr:hover td{background:rgba(71,215,160,.04)}
+.small{font-size:12px;color:var(--muted)}.tag{display:inline-block;border:1px solid #326c53;background:#123a2b;border-radius:99px;padding:4px 10px;color:#c5f8dd;font-size:12px;margin:2px 3px 2px 0}
+.actions{display:flex;gap:8px;flex-wrap:wrap}.error{color:#ffacb9;font-weight:700;background:rgba(255,80,110,.10);border:1px solid rgba(255,100,130,.35);border-radius:10px;padding:11px 13px}.planner-reminder{color:#d9ffec;background:linear-gradient(110deg,rgba(31,132,91,.30),rgba(39,120,104,.20));border:1px solid #48c995;border-left:4px solid #57e3a6;border-radius:10px;padding:12px 14px;margin:14px 0;font-weight:700}.planner-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.planner-actions button{min-width:170px}
+ul{padding-left:21px}li{padding:3px 0;color:var(--muted)}
+@keyframes up{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:600px){header{padding-top:26px}main{padding-bottom:28px}table{font-size:12px;display:block;overflow-x:auto}td,th{padding:8px;min-width:105px}.card{padding:14px}nav button{flex:1}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
 </style></head><body><header><h1>JEE 2027 Study Hub</h1><p>One connected tracker and adaptive planner. Mark chapters complete and the planner will automatically focus on what's left.</p></header><nav><button class="active" data-tab="tracker">Syllabus tracker</button><button data-tab="planner">Adaptive study planner</button></nav><main>
-<section id="tracker" class="panel active"><div id="summary" class="grid"></div><div class="card actions"><input id="search" type="search" placeholder="Search chapters or subtopics"><button id="expand">Expand subtopics</button><button id="collapse">Collapse subtopics</button><button id="clear">Clear all ticks</button></div><div id="subjects"></div></section>
-<section id="planner" class="panel"><div class="card"><h2>Planner preferences</h2><div class="settings"><label class="field">Study hours<select id="hours"><option value="" selected disabled>Select hours</option><option>6</option><option>7</option><option>8</option></select></label><label class="field">Start time<input id="start" type="time" value="10:00"></label><label class="field">End time<input id="end" type="time" value="00:00"></label><label class="field">Protected break starts<input id="breakStart" type="time" value="15:00"></label><label class="field">Protected break ends<input id="breakEnd" type="time" value="18:00"></label><label class="field">Online studying / coaching hours<select id="coaching"><option value="" selected disabled>Select hours</option><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label><label class="field">Maths share<select id="math"><option value="" selected disabled>Select share</option><option>30</option><option>34</option><option>40</option></select></label><label class="field">Physics share (%)<select id="physics"><option value="" selected disabled>Select share</option><option>25</option><option>30</option><option>33</option><option>35</option><option>40</option></select></label><label class="field">Chemistry share (%)<select id="chemistry"><option value="" selected disabled>Select share</option><option>20</option><option>25</option><option>30</option><option>33</option><option>35</option><option>40</option></select></label></div><p class="small">Online studying/coaching can be set from 0 to 4 hours and is included in your selected daily study hours. Set a weight percentage for each subject; the three shares are normalized automatically if they do not add up to 100%. Keep the 3–6 PM break or change it whenever needed.</p><button class="primary" id="generate">Generate a fresh planner</button></div><div class="card"><h2>Today's adaptive plan</h2><div id="daily"></div></div><div class="card"><h2>Remaining syllabus plan</h2><p class="small">Every regeneration reshuffles unfinished chapters, balances the three subjects, and creates a new sequence. Completed chapters disappear from this plan automatically.</p><div id="remaining"></div></div><div class="card"><h2>Preparation milestones</h2><ul><li>By 20 December: finish first-pass syllabus coverage.</li><li>21–31 December: first complete revision.</li><li>1–12 January: PYQs, mocks and weak-topic repair.</li><li>13–20 January: final mock and revision phase.</li><li>21 January: light revision and rest.</li></ul></div></section></main>
+<section id="tracker" class="panel active"><div id="summary" class="grid"></div><div class="card actions"><input id="search" type="search" placeholder="Search chapters or subtopics"><button id="expand">Expand All</button><button id="collapse">Collapse All</button><button id="expandSubs">Expand Subtopics</button><button id="collapseSubs">Collapse Subtopics</button><button id="clear">Clear all ticks</button></div><div id="subjects"></div></section>
+<section id="planner" class="panel"><div class="card"><h2>Planner preferences</h2><div class="settings"><label class="field">Study hours<select id="hours"><option value="" selected disabled>Select hours</option><option>6</option><option>7</option><option>8</option></select></label><label class="field">Start time<input id="start" type="time" value="10:00"></label><label class="field">End time<input id="end" type="time" value="00:00"></label><label class="field">Protected break starts<input id="breakStart" type="time" value="15:00"></label><label class="field">Protected break ends<input id="breakEnd" type="time" value="18:00"></label><label class="field">Online studying / coaching hours<select id="coaching"><option value="" selected disabled>Select hours</option><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label><label class="field">Mathematics weightage (%)<input id="math" type="number" min="0" max="100" step="any" inputmode="decimal" placeholder="Enter Maths weightage"></label><label class="field">Physics weightage (%)<input id="physics" type="number" min="0" max="100" step="any" inputmode="decimal" placeholder="Enter Physics weightage"></label><label class="field">Chemistry weightage (%)<input id="chemistry" type="number" min="0" max="100" step="any" inputmode="decimal" placeholder="Enter Chemistry weightage"></label></div><p class="small">Online studying/coaching can be set from 0 to 4 hours and is included in your selected daily study hours. Enter a weightage for each subject. The planner distributes self-study time in the same ratio; the values do not need to add up to 100%. Keep the 3–6 PM break or change it whenever needed.</p><button class="primary" id="generate">Generate a fresh planner</button></div><div class="card"><h2>Today's adaptive plan</h2><div id="daily"></div></div><div class="card"><h2>Remaining syllabus plan</h2><p class="small">Every regeneration reshuffles unfinished chapters, balances the three subjects, and creates a new sequence. Completed chapters disappear from this plan automatically.</p><div id="remaining"></div></div><div class="card"><h2>Preparation milestones</h2><ul><li>By 20 December: finish first-pass syllabus coverage.</li><li>21–31 December: first complete revision.</li><li>1–12 January: PYQs, mocks and weak-topic repair.</li><li>13–20 January: final mock and revision phase.</li><li>21 January: light revision and rest.</li></ul></div></section></main>
 <script>
 const syllabus=[
 ['Physics',['Units and Measurements','Kinematics','Laws of Motion','Work, Energy and Power','Rotational Motion','Gravitation','Properties of Solids and Liquids','Thermodynamics','Kinetic Theory of Gases','Oscillations and Waves','Electrostatics','Current Electricity','Magnetic Effects of Current and Magnetism','Electromagnetic Induction and Alternating Currents','Electromagnetic Waves','Optics','Dual Nature of Matter and Radiation','Atoms and Nuclei','Electronic Devices','Experimental Skills']],
@@ -13,8 +46,11 @@ const syllabus=[
 ];
 const subs={ 'Kinematics':'Motion in a straight line; Motion in a plane; Vectors; Relative motion; Projectile motion','Rotational Motion':'Centre of mass; Torque; Angular momentum; Moment of inertia; Rolling motion','Electrostatics':'Electric charges and fields; Potential; Gauss law; Capacitance','Optics':'Ray optics; Wave optics; Interference; Diffraction; Polarisation','Atomic Structure':'Bohr model; Quantum numbers; Orbitals; Electronic configuration','Chemical Bonding and Molecular Structure':'Ionic and covalent bonding; VSEPR; Hybridisation; Molecular orbital theory','Equilibrium':'Chemical equilibrium; Ionic equilibrium; Acids and bases; Buffers; Solubility product','Some Basic Principles of Organic Chemistry (GOC)':'Nomenclature; Isomerism; Electronic effects; Reaction intermediates; Acidity and basicity','Coordinate Geometry':'Straight lines; Circles; Parabola; Ellipse; Hyperbola','Integral Calculus':'Indefinite integrals; Definite integrals; Area under curves','Three-Dimensional Geometry':'Coordinates; Direction ratios; Lines; Angles and distances'};
 const KEY='jee27_shared_progress_v2';let state=JSON.parse(localStorage.getItem(KEY)||'{}');
-const collapsedSubjects=new Set(),collapsedChapters=new Set();
-const key=(s,c)=>s+'|'+c;const done=(s,c)=>!!state[key(s,c)];
+const collapsedSubjects=new Set(syllabus.map(([s])=>s)),collapsedChapters=new Set(syllabus.flatMap(([s,cs])=>cs.map(c=>s+'|'+c)));
+const key=(s,c)=>s+'|'+c;
+const partsFor=c=>(subs[c]||'Core concepts; Standard problems; JEE Main PYQs').split('; ');
+const subKey=(s,c,i)=>'sub|'+s+'|'+c+'|'+i;
+const done=(s,c)=>!!state[key(s,c)];
 function renderSummary(){
  let all=0,completed=0;
  document.getElementById('summary').innerHTML=syllabus.map(([s,cs])=>{
@@ -33,7 +69,7 @@ function renderTracker(){
  document.getElementById('subjects').innerHTML=syllabus.map(([s,cs])=>{
   let subjectClosed=collapsedSubjects.has(s);
   let visibleChapters=cs.map(c=>{
-   let parts=(subs[c]||'Core concepts; Standard problems; JEE Main PYQs').split('; ');
+   let parts=partsFor(c);
    let chapterId=key(s,c),chapterClosed=collapsedChapters.has(chapterId);
    return `<div class="chapter" data-q="${(s+' '+c+' '+parts.join(' ')).toLowerCase()}">
     <div style="display:flex;align-items:center;gap:5px">
@@ -53,10 +89,20 @@ function renderTracker(){
   </div>`;
  }).join('');
  document.querySelectorAll('[data-c]').forEach(el=>el.onchange=()=>{
-  state[key(el.dataset.s,el.dataset.c)]=el.checked;persist();
+  const s=el.dataset.s,c=el.dataset.c,checked=el.checked;
+  state[key(s,c)]=checked;
+  partsFor(c).forEach((_,i)=>{state[subKey(s,c,i)]=checked;});
+  document.querySelectorAll(`[data-sub^="${s}|${c}|"]`).forEach(sub=>sub.checked=checked);
+  persist();
  });
  document.querySelectorAll('[data-sub]').forEach(el=>el.onchange=()=>{
-  state['sub|'+el.dataset.sub]=el.checked;localStorage.setItem(KEY,JSON.stringify(state));
+  const [s,c,index]=el.dataset.sub.split('|');
+  state[subKey(s,c,index)]=el.checked;
+  const allChecked=partsFor(c).every((_,i)=>!!state[subKey(s,c,i)]);
+  state[key(s,c)]=allChecked;
+  const chapterCheckbox=document.querySelector(`[data-s="${s}"][data-c="${c}"]`);
+  if(chapterCheckbox)chapterCheckbox.checked=allChecked;
+  persist();
  });
  document.querySelectorAll('.chapter').forEach(el=>el.style.display=el.dataset.q.includes(q)?'':'none');
 }
@@ -64,7 +110,73 @@ function remaining(){return syllabus.map(([s,cs])=>({subject:s,chapters:cs.filte
 function shuffle(a){for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function renderRemaining(){let r=remaining();document.getElementById('remaining').innerHTML=r.length?r.map(x=>`<p><strong>${x.subject}</strong>: ${x.chapters.length} remaining — ${x.chapters.join(', ')}</p>`).join(''):'<p>All chapters are marked complete. Use this section for revision and mock-test planning.</p>'}
 function mins(t){let [h,m]=t.split(':').map(Number);return h*60+m}function clock(m){m=(m+1440)%1440;let h=Math.floor(m/60);return `${(h%12)||12}:${String(m%60).padStart(2,'0')} ${h>=12?'PM':'AM'}`}
-function makePlan(){let hoursValue=document.getElementById('hours').value,coachingValue=document.getElementById('coaching').value,mathValue=document.getElementById('math').value,physicsValue=document.getElementById('physics').value,chemistryValue=document.getElementById('chemistry').value;if(!hoursValue||coachingValue===''||mathValue===''||physicsValue===''||chemistryValue===''){document.getElementById('daily').innerHTML='<p>Please choose study hours, online studying/coaching hours, and the Maths, Physics and Chemistry weight percentages, then generate your plan.</p>';return}let hours=+hoursValue,total=hours*60,start=mins(document.getElementById('start').value),end=mins(document.getElementById('end').value);if(end<=start)end+=1440;let bs=mins(document.getElementById('breakStart').value),be=mins(document.getElementById('breakEnd').value);if(be<=bs)be+=1440;let slots=[];if(bs>start)slots.push([start,Math.min(bs,end)]);if(be<end)slots.push([Math.max(be,start),end]);let avail=slots.reduce((a,x)=>a+Math.max(0,x[1]-x[0]),0);if(avail<total){document.getElementById('daily').innerHTML='<p>Not enough available time. Widen the study window or shorten the protected break.</p>';return}let subjects=['Mathematics','Physics','Chemistry'];let m=+mathValue,p=+physicsValue,c=+chemistryValue;let sum=m+p+c;let coaching=Math.min(+coachingValue*60,total);let selfStudy=total-coaching;let allocations=[Math.round(selfStudy*m/sum),Math.round(selfStudy*p/sum),0];allocations[2]=selfStudy-allocations[0]-allocations[1];let r=remaining();let chapterPool=[];r.forEach(x=>x.chapters.forEach(ch=>chapterPool.push({subject:x.subject.includes('Chemistry')?'Chemistry':x.subject,chapter:ch})));shuffle(chapterPool);let blocks=subjects.map((s,i)=>({subject:s,mins:allocations[i],type:'Self-study: concepts + practice'}));if(coaching)blocks.push({subject:'Online coaching',mins:coaching,type:'Online class (included in daily total)'});let tasks=[],seg=0,pos=slots[0][0];let shuffledSubjects=shuffle([...blocks.filter(b=>b.mins>0)]);shuffledSubjects.forEach(b=>{let left=b.mins;while(left>0&&seg<slots.length){if(pos>=slots[seg][1]){seg++;if(seg<slots.length)pos=slots[seg][0];continue}let take=Math.min(left,slots[seg][1]-pos);tasks.push({...b,start:pos,end:pos+take});pos+=take;left-=take}});tasks=tasks.map(t=>{let candidates=chapterPool.filter(x=>x.subject===t.subject);let chosen=candidates.length?candidates[Math.floor(Math.random()*candidates.length)].chapter:(t.subject==='Mathematics'?'PYQs and weak topics':'Revision and PYQs');return {...t,chapter:chosen}});document.getElementById('daily').innerHTML=`<p><span class="tag">${hours} focused hours</span> <span class="tag">Self-study split: Maths ${Math.round(m/sum*100)}% · Physics ${Math.round(p/sum*100)}% · Chemistry ${Math.round(c/sum*100)}%</span> <span class="tag">Fresh arrangement #${Math.floor(Math.random()*9000+1000)}</span> <span class="tag">${document.getElementById('breakStart').value}–${document.getElementById('breakEnd').value} protected</span></p><table><tr><th>Time</th><th>Subject / session</th><th>Suggested chapter focus</th></tr>${tasks.map(t=>`<tr><td>${clock(t.start)}–${clock(t.end)}</td><td>${t.subject}<div class="small">${t.type}</div></td><td>${t.chapter}</td></tr>`).join('')}</table><p class="small">Regenerate for a different order and chapter focus. Ticked chapters are automatically excluded from future plans. Your tracker and planner share the same saved progress on this browser.</p>`;renderRemaining()}
+function makePlan(){
+ const priorActions=document.getElementById('plannerActions');if(priorActions)priorActions.remove();
+ let hoursValue=document.getElementById('hours').value;
+ let coachingValue=document.getElementById('coaching').value;
+ let weightValues=['math','physics','chemistry'].map(id=>document.getElementById(id).value.trim());
+ if(!hoursValue||coachingValue===''){
+  document.getElementById('daily').innerHTML='<p>Please choose your study hours and online studying/coaching hours.</p>';return;
+ }
+ const weights=weightValues.map(v=>v===''?NaN:Number(v));
+ const enteredTotal=weights.reduce((a,b)=>a+b,0);
+ if(weights.some(v=>!Number.isFinite(v)||v<0||v>100)||Math.abs(enteredTotal-100)>0.001){
+  document.getElementById('daily').innerHTML='<p class="error" role="alert">Please choose values adding upto 100%</p>';return;
+ }
+ let hours=+hoursValue,total=hours*60,start=mins(document.getElementById('start').value),end=mins(document.getElementById('end').value);
+ if(end<=start)end+=1440;
+ let bs=mins(document.getElementById('breakStart').value),be=mins(document.getElementById('breakEnd').value);
+ if(be<=bs)be+=1440;
+ let slots=[];
+ if(bs>start)slots.push([start,Math.min(bs,end)]);
+ if(be<end)slots.push([Math.max(be,start),end]);
+ let avail=slots.reduce((a,x)=>a+Math.max(0,x[1]-x[0]),0);
+ if(avail<total){
+  document.getElementById('daily').innerHTML='<p>Not enough available time. Widen the study window or shorten the protected break.</p>';return;
+ }
+ const subjects=['Mathematics','Physics','Chemistry'];
+ const weightTotal=weights.reduce((a,b)=>a+b,0);
+ const coaching=Math.min(+coachingValue*60,total);
+ const selfStudy=total-coaching;
+ const raw=weights.map(w=>selfStudy*w/weightTotal);
+ const allocations=raw.map(Math.floor);
+ let leftover=selfStudy-allocations.reduce((a,b)=>a+b,0);
+ const remainderOrder=raw.map((v,i)=>({i,frac:v-Math.floor(v)})).sort((a,b)=>b.frac-a.frac);
+ for(let i=0;i<leftover;i++)allocations[remainderOrder[i%remainderOrder.length].i]++;
+ let r=remaining(),chapterPool=[];
+ r.forEach(x=>x.chapters.forEach(ch=>chapterPool.push({
+  subject:x.subject.includes('Chemistry')?'Chemistry':x.subject,
+  chapter:ch
+ })));
+ shuffle(chapterPool);
+ let blocks=subjects.map((s,i)=>({subject:s,mins:allocations[i],type:'Self-study: concepts + practice'}));
+ if(coaching)blocks.push({subject:'Online coaching',mins:coaching,type:'Online class (included in daily total)'});
+ let tasks=[],seg=0,pos=slots[0][0];
+ let shuffledSubjects=shuffle([...blocks.filter(b=>b.mins>0)]);
+ shuffledSubjects.forEach(b=>{
+  let left=b.mins;
+  while(left>0&&seg<slots.length){
+   if(pos>=slots[seg][1]){seg++;if(seg<slots.length)pos=slots[seg][0];continue;}
+   let take=Math.min(left,slots[seg][1]-pos);
+   tasks.push({...b,start:pos,end:pos+take});
+   pos+=take;left-=take;
+  }
+ });
+ tasks=tasks.map(t=>{
+  let candidates=chapterPool.filter(x=>x.subject===t.subject);
+  let chosen=candidates.length?candidates[Math.floor(Math.random()*candidates.length)].chapter:
+   (t.subject==='Mathematics'?'PYQs and weak topics':t.subject==='Physics'?'Physics revision and PYQs':t.subject==='Chemistry'?'Chemistry revision and PYQs':'—');
+  return {...t,chapter:chosen};
+ });
+ const pct=weights.map(w=>Math.round(w/weightTotal*100));
+ document.getElementById('daily').innerHTML=
+  `<div class="planner-reminder" role="status">Your planner is ready! Remember to download your planner using the button below so you have a copy saved on your device.</div>
+  <p><span class="tag">${hours} focused hours</span> <span class="tag">Self-study split: Maths ${pct[0]}% · Physics ${pct[1]}% · Chemistry ${pct[2]}%</span> <span class="tag">Fresh arrangement #${Math.floor(Math.random()*9000+1000)}</span> <span class="tag">${document.getElementById('breakStart').value}–${document.getElementById('breakEnd').value} protected</span></p>
+  <table><tr><th>Time</th><th>Subject / session</th><th>Suggested chapter focus</th></tr>${tasks.map(t=>`<tr><td>${clock(t.start)}–${clock(t.end)}</td><td>${t.subject}<div class="small">${t.type}</div></td><td>${t.chapter}</td></tr>`).join('')}</table>
+  <p class="small">Self-study minutes are divided according to the three entered weightages. Regenerate for a different order and chapter focus. Ticked chapters are automatically excluded from future plans.</p>`;
+ renderRemaining();
+ addPlannerActions();
+}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.panel').forEach(x=>x.classList.toggle('active',x.id===b.dataset.tab));if(b.dataset.tab==='planner')renderRemaining()});document.getElementById('search').oninput=renderTracker;
 document.getElementById('subjects').addEventListener('click',e=>{
  const sb=e.target.closest('[data-toggle-subject]');
@@ -79,6 +191,7 @@ document.getElementById('subjects').addEventListener('click',e=>{
   renderTracker();
  }
 });
+// Expand/collapse every subject and its chapters.
 document.getElementById('expand').onclick=()=>{
  collapsedSubjects.clear();collapsedChapters.clear();renderTracker();
 };
@@ -86,6 +199,58 @@ document.getElementById('collapse').onclick=()=>{
  syllabus.forEach(([s,cs])=>{collapsedSubjects.add(s);cs.forEach(c=>collapsedChapters.add(key(s,c)))});
  renderTracker();
 };
+// These two controls affect only the chapter subtopic lists; subject visibility is unchanged.
+document.getElementById('expandSubs').onclick=()=>{
+ collapsedChapters.clear();renderTracker();
+};
+document.getElementById('collapseSubs').onclick=()=>{
+ syllabus.forEach(([s,cs])=>cs.forEach(c=>collapsedChapters.add(key(s,c))));
+ renderTracker();
+};
 document.getElementById('clear').onclick=()=>{if(confirm('Clear all chapter and subtopic selections?')){state={};persist();renderTracker()}};
+function addPlannerActions(){
+ const old=document.getElementById('plannerActions');
+ if(old)old.remove();
+ const actions=document.createElement('div');
+ actions.id='plannerActions';
+ actions.className='planner-actions';
+ actions.innerHTML='<button type="button" class="primary" id="downloadPlanner">Download planner</button><button type="button" id="shareWebsite">Share website</button>';
+ document.getElementById('daily').appendChild(actions);
+ document.getElementById('downloadPlanner').onclick=()=>{
+  const stamp=new Date();
+  const date=stamp.toLocaleDateString();
+  const content=[
+   'JEE 2027 STUDY HUB — PERSONAL STUDY PLANNER',
+   'Generated: '+date+' '+stamp.toLocaleTimeString(),
+   '',
+   'TODAY\'S ADAPTIVE PLAN',
+   document.getElementById('daily').innerText.replace(/Download planner\\s*Share website\\s*/,'').trim(),
+   '',
+   'REMAINING SYLLABUS',
+   document.getElementById('remaining').innerText.trim()
+  ].join('\\n');
+  const blob=new Blob([content],{type:'text/plain;charset=utf-8'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;
+  a.download='JEE-Study-Planner-'+stamp.toISOString().slice(0,10)+'.txt';
+  document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+ };
+ document.getElementById('shareWebsite').onclick=async()=>{
+  const shareData={title:'JEE 2027 Study Hub',text:'Check out this JEE 2027 syllabus tracker and adaptive study planner:',url:location.href};
+  try{
+   if(navigator.share)await navigator.share(shareData);
+   else if(navigator.clipboard&&location.protocol!=='file:'){
+    await navigator.clipboard.writeText(location.href);
+    alert('Website link copied. You can now share it with anyone.');
+   }else{
+    prompt('Copy your website link to share it:',location.href);
+   }
+  }catch(err){
+   if(err&&err.name!=='AbortError')alert('Unable to open the share option. You can copy the website address from your browser.');
+  }
+ };
+}
 document.getElementById('generate').onclick=makePlan;renderTracker();renderRemaining();
 </script></body></html>
